@@ -223,7 +223,8 @@ h2 {
   padding: 26px;
 }
 .feature-text { flex: 1; min-width: 180px; }
-.feature h3 { font-size: 20px; margin-bottom: 4px; }
+.feature h4 { font-size: 20px; margin-bottom: 4px; }
+.feature h4 bdi { white-space: nowrap; }
 
 .wave { display: flex; align-items: center; gap: 4px; height: 62px; }
 .wave i { width: 5px; border-radius: 3px; background: var(--accent); opacity: 0.85; }
@@ -264,7 +265,7 @@ footer {
 .contact-rows a { overflow-wrap: anywhere; text-align: right; }
 :focus-visible { outline: 3px solid #f9c946; outline-offset: 3px; }
 #photography .label { color: #9ed8d1; }
-#podcast .label, .wave i { color: #cdb5fb; }
+.wave i { color: #cdb5fb; }
 .wave i { background: currentColor; }
 @media (max-width: 540px) {
   .chapter, .identity { padding-inline: 18px; }
@@ -300,7 +301,7 @@ footer {
 
 <section class="chapter" id="video">
   <p class="label">01 / Video work</p>
-  <h2>Selected reels</h2>
+  <h2>Selected video projects</h2>
 
   <h3 class="subhead">Filming &amp; editing <span>On set and in the edit</span></h3>
   <div class="reel-grid">
@@ -354,6 +355,18 @@ footer {
       </div>
     </article>
   </div>
+
+  <section id="podcast" aria-labelledby="podcast-heading">
+    <h3 class="subhead" id="podcast-heading">Podcast editing</h3>
+    <div class="feature">
+      <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="feature-text">
+        <h4>RF Podcast <bdi lang="ar" dir="rtl">إذاعة رف</bdi></h4>
+        <p class="publisher">Reel editing</p>
+      </div>
+      <a class="btn btn-secondary" href="https://www.youtube.com/@RFPodcast-Ae">Open YouTube channel</a>
+    </div>
+  </section>
 </section>
 
 <section class="chapter" id="photography">
@@ -380,21 +393,8 @@ footer {
   <a class="btn btn-secondary" href="https://www.behance.net/islamelmogy1">See more on Behance</a>
 </section>
 
-<section class="chapter" id="podcast">
-  <p class="label">03 / Podcast</p>
-  <h2>Podcast editing</h2>
-  <div class="feature">
-    <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-    <div class="feature-text">
-      <h3>RF Podcast <bdi lang="ar" dir="rtl">إذاعة رف</bdi></h3>
-      <p class="publisher">Reel editing</p>
-    </div>
-    <a class="btn btn-secondary" href="https://www.youtube.com/@RFPodcast-Ae">Open YouTube channel</a>
-  </div>
-</section>
-
 <section class="chapter" id="contact">
-  <p class="label">04 / Contact</p>
+  <p class="label">03 / Contact</p>
   <h2>Let's talk about your project</h2>
   <a class="btn btn-primary" id="email-button">Send an email</a>
   <div class="contact-rows">
