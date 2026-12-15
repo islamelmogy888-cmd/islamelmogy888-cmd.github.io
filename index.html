@@ -396,10 +396,10 @@ footer {
 <section class="chapter" id="contact">
   <p class="label">04 / Contact</p>
   <h2>Let's talk about your project</h2>
-  <a class="btn btn-primary" href="/cdn-cgi/l/email-protection#3059435c515d555c5d5f574908080870575d51595c1e535f5d">Send an email</a>
+  <a class="btn btn-primary" id="email-button">Send an email</a>
   <div class="contact-rows">
     <p><span>Phone</span><a class="textlink" href="tel:+971555741798">+971 55 574 1798</a></p>
-    <p><span>Email</span><a class="textlink" href="/cdn-cgi/l/email-protection#e9809a8588848c8584868e90d1d1d1a98e84888085c78a8684"><span class="__cf_email__" data-cfemail="3e574d525f535b52535159470606067e59535f5752105d5153">[email&#160;protected]</span></a></p>
+    <p><span>Email</span><a class="textlink" id="email-address">Email address</a></p>
   </div>
 </section>
 
@@ -407,5 +407,14 @@ footer {
 
 <footer>Islam Elmogy · Dubai, UAE</footer>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+<script>
+(() => {
+  const address = "islamelmogy888" + String.fromCharCode(64) + "gmail" + "." + "com";
+  const button = document.getElementById("email-button");
+  const link = document.getElementById("email-address");
+  button.href = link.href = "mailto:" + address;
+  link.textContent = address;
+})();
+</script>
+</body>
 </html>
